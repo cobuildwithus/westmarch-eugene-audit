@@ -1,0 +1,12 @@
+{
+  "slug": "eugene-audit",
+  "nodeId": "eugene-audit",
+  "title": "Eugene spending audit",
+  "shortLabel": "Eugene audit",
+  "question": "Where does Eugene's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-eugene-audit",
+  "benchmarkToolsSha": null
+}
